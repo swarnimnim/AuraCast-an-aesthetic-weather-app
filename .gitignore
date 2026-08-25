@@ -10,6 +10,8 @@ lerna-debug.log*
 # Diagnostic / TypeScript build info
 *.tsbuildinfo
 .eslintcache
+vite.config.js
+vite.config.d.ts
 
 # Dependency directories
 node_modules/
